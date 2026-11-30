@@ -4,19 +4,18 @@
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":10,"eventType":7,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_OpenableWoodDoor",
   "overriddenProperties":[],
   "parent":{
-    "name":"Ruins",
-    "path":"folders/Objects/Interactables/Ruins.yy",
+    "name":"Activations",
+    "path":"folders/Objects/Activations.yy",
   },
   "parentObjectId":{
-    "name":"par_speaker",
-    "path":"objects/par_speaker/par_speaker.yy",
+    "name":"par_activator",
+    "path":"objects/par_activator/par_activator.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

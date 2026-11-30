@@ -4,11 +4,10 @@ draw_self()
 
 var _vol = global.sfxVolume * global.masterVolume
 
-if choice_variable = "Open" {
-	active = false;
+if activation = 1 {
 	sprite_index = spr_WoodOpeningDoor
 	if image_index = 4 {
-		choice_variable = "Opened";
+		activation = 2
 	}
 	if image_index = 1 {
 		audio_play_sound(sfx_DoorOpening, 5, false, _vol)
@@ -16,12 +15,11 @@ if choice_variable = "Open" {
 	}
 }
 
-if choice_variable = "Opened" {
+if activation = 2 {
 	if interaction = false {
 		sprite_index = spr_WoodOpenedDoor
 		global.Immobilize = 0;
 		global.animating = false;
-		active = false;
 		//choice_variable = "Opened2"
 		instance_destroy(collision)
 		interaction = true;

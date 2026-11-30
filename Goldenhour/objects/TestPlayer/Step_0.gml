@@ -494,6 +494,7 @@ if global.inventoryBag = true {
 		if pauseMenu == "Closed" {
 			if global.cutscene = false {
 			if global.menuOpen == false {
+				if global.animating = false {
 				if(global.inventoryOpen == 0)
 				{
 					if(global.Talking == 0)
@@ -552,6 +553,7 @@ if global.inventoryBag = true {
 						itemCombineType2 = 0;
 					}
 				}
+			}
 			}
 		}
 		}

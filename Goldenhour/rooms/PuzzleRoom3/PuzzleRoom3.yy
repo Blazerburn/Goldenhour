@@ -103,7 +103,7 @@
           -35,47,1,4,-8,28,1,8,-6,47,1,24,-8,0,1,16,-6,47,1,24,-8,-2147483648,1,16,-6,47,1,24,-8,-2147483648,1,
           16,-6,47,1,24,-5,0,-3,-2147483648,1,16,-6,47,1,2,-3,20,1,36,-4,-2147483648,1,16,-10,47,1,24,-4,0,1,16,
           -10,47,6,2,20,20,36,0,16,-13,47,3,2,20,1,-51,47,-16,28,-80,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"RuinBrickTileSet","path":"tilesets/RuinBrickTileSet/RuinBrickTileSet.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"RuinBrickTileSet","path":"tilesets/RuinBrickTileSet/RuinBrickTileSet.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"TreesBaseABOVE","depth":800,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"TreesBaseABOVE","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":20,"SerialiseWidth":16,"TileCompressedData":[
           -238,-2147483648,2,15,8,-48,-2147483648,32,8,9,10,11,12,13,14,15,8,9,10,11,12,13,14,15,16,17,18,19,20,
           21,22,23,16,17,18,19,20,21,22,23,
@@ -195,9 +195,9 @@
           1,2,-6,20,1,1,-76,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"BoxPathTileSet_3","path":"tilesets/BoxPathTileSet_3/BoxPathTileSet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Pathway","depth":2300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Pathway","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":20,"SerialiseWidth":16,"TileCompressedData":[
-          -129,-2147483648,2,34,36,-13,-2147483648,5,20,1,2,20,36,-6,-2147483648,1,0,-4,-2147483648,-4,28,1,10,
-          -3,20,5,36,0,34,20,36,-7,-2147483648,10,40,12,28,28,30,33,29,8,2,36,-7,-2147483648,1,44,-5,-2147483648,
-          3,16,47,24,-13,-2147483648,5,40,8,2,20,20,-12,-2147483648,1,40,-3,28,-80,-2147483648,
+          -129,-2147483648,-3,0,-12,-2147483648,-4,20,1,36,-6,-2147483648,1,0,-4,-2147483648,-4,28,1,10,-7,20,
+          1,36,-6,-2147483648,2,0,40,-6,28,3,8,2,36,-7,-2147483648,-6,0,3,40,8,24,-12,-2147483648,6,46,0,16,2,
+          20,20,-12,-2147483648,1,40,-3,28,-80,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"RuinPathTileSet","path":"tilesets/RuinPathTileSet/RuinPathTileSet.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Floor","depth":2400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Floor","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":20,"SerialiseWidth":16,"TileCompressedData":[
           -45,-2147483648,3,24,25,26,-13,-2147483648,6,32,33,34,24,25,26,-10,-2147483648,38,40,41,42,32,33,34,

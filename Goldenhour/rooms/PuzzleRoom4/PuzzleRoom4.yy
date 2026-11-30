@@ -264,10 +264,10 @@
         ],"TileDataFormat":1,},"tilesetId":{"name":"RuinBrickTileSet","path":"tilesets/RuinBrickTileSet/RuinBrickTileSet.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Transition","depth":2400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Transition","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":17,"SerialiseWidth":19,"TileCompressedData":[-4,-2147483648,-3,15,-16,-2147483648,-3,23,-297,-2147483648,],"TileDataFormat":1,},"tilesetId":{"name":"TransitionTileSet","path":"tilesets/TransitionTileSet/TransitionTileSet.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Pathway","depth":2500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Pathway","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":17,"SerialiseWidth":19,"TileCompressedData":[
-          -4,-2147483648,2,32,0,-17,-2147483648,2,17,36,-17,-2147483648,2,16,24,-17,-2147483648,2,16,24,-13,-2147483648,
+          -4,-2147483648,2,16,24,-17,-2147483648,2,16,24,-17,-2147483648,2,16,24,-17,-2147483648,2,16,24,-13,-2147483648,
           -4,20,3,1,2,36,-3,-2147483648,3,34,20,36,-6,-2147483648,-4,28,10,8,47,2,36,0,34,5,28,30,22,-5,20,-3,
           -2147483648,11,0,40,12,28,30,33,29,38,-2147483648,-2147483648,40,-5,28,-3,-2147483648,5,46,0,32,0,0,
-          -14,-2147483648,5,0,34,26,0,0,-7,-2147483648,1,46,-6,-2147483648,3,0,16,24,-3,0,-14,-2147483648,3,16,
+          -14,-2147483648,5,0,34,26,0,0,-7,-2147483648,1,0,-6,-2147483648,3,0,16,24,-3,0,-14,-2147483648,3,16,
           2,36,-16,-2147483648,3,40,8,24,-17,-2147483648,3,40,10,36,-17,-2147483648,2,40,38,-18,-2147483648,1,
           0,-49,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"RuinPathTileSet","path":"tilesets/RuinPathTileSet/RuinPathTileSet.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
