@@ -8,11 +8,11 @@ if(global.RoomSpawnpoints == 1){	/// @DnDAction : YoYo Games.Instances.Create_
 	/// @DnDHash : 09972AC6
 	/// @DnDParent : 54620D23
 	/// @DnDArgument : "xpos" "32"
-	/// @DnDArgument : "ypos" "352"
+	/// @DnDArgument : "ypos" "336"
 	/// @DnDArgument : "objectid" "TestPlayer"
 	/// @DnDArgument : "layer" ""Player""
 	/// @DnDSaveInfo : "objectid" "TestPlayer"
-	instance_create_layer(32, 352, "Player", TestPlayer);}
+	instance_create_layer(32, 336, "Player", TestPlayer);}
 
 /// @DnDAction : YoYo Games.Common.Else
 /// @DnDVersion : 1
@@ -28,8 +28,8 @@ else{	/// @DnDAction : YoYo Games.Common.If_Variable
 		/// @DnDHash : 4843F3DE
 		/// @DnDParent : 5C63F3BF
 		/// @DnDArgument : "xpos" "672"
-		/// @DnDArgument : "ypos" "160"
+		/// @DnDArgument : "ypos" "144"
 		/// @DnDArgument : "objectid" "TestPlayer"
 		/// @DnDArgument : "layer" ""Player""
 		/// @DnDSaveInfo : "objectid" "TestPlayer"
-		instance_create_layer(672, 160, "Player", TestPlayer);}}
+		instance_create_layer(672, 144, "Player", TestPlayer);}}

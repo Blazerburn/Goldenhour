@@ -1,3 +1,5 @@
+
+// Player Globals
 global.itemCombiningType1 = 0;
 global.itemCombiningType2 = 0;
 

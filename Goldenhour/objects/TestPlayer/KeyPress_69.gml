@@ -15,7 +15,7 @@ show_debug_message(global.lay_alpha);*/
 
 global.shiningCityPowered = 1;
 
-
+activate_follower()
 
 global.inventoryBag = true;
 
