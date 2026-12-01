@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"continue_dialogue",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"continue_dialogue",
+  "parent":{
+    "name":"FC_DialogueSystem",
+    "path":"folders/Scripts/FC_DialogueSystem.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

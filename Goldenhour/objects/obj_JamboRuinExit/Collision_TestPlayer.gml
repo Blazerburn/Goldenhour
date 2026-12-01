@@ -1,6 +1,6 @@
 if global.playerFollowers = 1 {
-	global.keepWalking = true;
 	if activation = 0 {
+		global.keepWalking = true;
 		create_textevent(
 				["Hey Condi!", 
 				"This conversation is just to test if the room will stop looping once we stop talking!",

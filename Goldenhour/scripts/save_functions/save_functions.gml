@@ -114,6 +114,7 @@ function save_room()
 	if room == StreetRoom3 {global.levelData.RightStreet = _roomStruct;};
 	if room == StreetRoom4 {global.levelData.BottomStreet = _roomStruct;};
 	if room == JamboRoom {global.levelData.JamboMeeting = _roomStruct;};
+	if room == rm_RuinConnection {global.levelData.RuinsConnection = _roomStruct;};
 	
 	show_debug_message(global.levelData);
 	 
@@ -154,6 +155,7 @@ function load_room()
 	if room == StreetRoom3 {_roomStruct = global.levelData.RightStreet;};
 	if room == StreetRoom4 {_roomStruct = global.levelData.BottomStreet;};
 	if room == JamboRoom {_roomStruct = global.levelData.JamboMeeting;};
+	if room == rm_RuinConnection {_roomStruct = global.levelData.RuinsConnection;};
 	
 	if global.menuOpen = true {
 		create_instance_layer(x, y, "Instances", obj_SaveMenu)

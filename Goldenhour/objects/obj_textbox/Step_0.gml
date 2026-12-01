@@ -1,6 +1,7 @@
 //We check the type of dialogue to see if it is 1) "normal" or 2) a player choice dialogue.
 var _vol = global.sfxVolume * global.masterVolume
 
+
 #region TYPE 0: NORMAL
 if(type[page] == 0){
 	if global.keepTalking = false {

@@ -91,6 +91,21 @@ global.shiftText = 0;
 global.keepWalking = false;
 global.keepTalking = false;
 global.textEventChoice = 0;
+global.resumeDialogue = false;
+global.pausedSpot = 0;
+global.pausedSpeaker = 0;
+global.pausedEffects = 0;
+global.pausedSpeed = 0;
+global.pausedType = 0;
+global.pausedText = 0;
+global.pausedLine = 0;
+global.pausedScript = 0;
+global.pausedCol = 0;
+global.pausedEmoticon = 0;
+global.pausedEmote = 0;
+global.pausedHeadshot = 0;
+global.pausedWalking = false;
+global.pausedTalking = false;
 
 // Cutscenes
 global.cutscene = false;

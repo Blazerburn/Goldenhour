@@ -92,6 +92,7 @@ global.levelData =
 	RightStreet : 0,
 	BottomStreet : 0,
 	JamboMeeting : 0,
+	RuinsConnection : 0,
 }
 
 global.roomInstances = 0;

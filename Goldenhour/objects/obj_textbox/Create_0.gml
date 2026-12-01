@@ -47,6 +47,7 @@ show_debug_message(itemSelection_y);
 
 global.Talking		= 1
 
+show_debug_message("KEEP WALKING: " + string(global.keepWalking))
 if global.keepWalking = false {
 	global.Immobilize	= 1
 }
@@ -104,6 +105,13 @@ name_box_text_y = name_box_y + y_buffer;
 finishede_x		= pos_x + boxWidth - x_buffer;
 finishede_y		= pos_y + boxHeight - y_buffer;
 
+if global.resumeDialogue = false {
+	page			= 0;
+}
+else {
+	page = global.pausedSpot
+	global.resumeDialogue = false;
+}
 
 letter			= 0;
 charCount		= 0;
@@ -111,7 +119,6 @@ charCount_f		= 0;
 text_speed		= 0;
 text_speed_c	= 0;
 audio_c			= 0;
-page			= 0;
 str_len			= -1;
 pause			= false;
 chosen			= false;
