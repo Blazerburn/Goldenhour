@@ -38,5 +38,5 @@
     "path":"sprites/ActivationCollision/ActivationCollision.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

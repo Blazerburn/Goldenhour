@@ -27,18 +27,22 @@ if(type[page] == 0){
 	}
 	else if global.keepTalking = true {
 		if activated = false {
-			global.recentlyInteracted = 10 + (15/1 + (charCount * 4));
+			show_debug_message(string_length(text_NE))
+			if global.talkFast = false {
+			global.recentlyInteracted = 10 + (15/1 + (string_length(text_NE) * 4)); }
+			else if global.talkFast = true {
+			global.recentlyInteracted = 2 * (string_length(text_NE)); }
 			activated = true;
 		}
 		if global.recentlyInteracted = 0 {
 			activated = false
 			//If we haven't "typed out" all the letters, immediately "type out" all letters (works as a "skip")
-			if(charCount < str_len){
+			/*if(charCount < str_len){
 				charCount = string_length(text_NE);
 			}
 		
 			//Only increase page IF page + 1,is less than the total number of entries
-			else if(page+1 < array_length_1d(text)){
+			else*/ if(page+1 < array_length_1d(text)){
 				event_perform(ev_other, ev_user0);
 				switch(nextline[page]){
 					case -1: instance_destroy();	exit;

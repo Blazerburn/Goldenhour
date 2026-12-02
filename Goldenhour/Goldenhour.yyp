@@ -417,6 +417,7 @@
     {"id":{"name":"Inventory_Holder","path":"scripts/Inventory_Holder/Inventory_Holder.yy",},},
     {"id":{"name":"Inventory_Variables","path":"scripts/Inventory_Variables/Inventory_Variables.yy",},},
     {"id":{"name":"item_info","path":"scripts/item_info/item_info.yy",},},
+    {"id":{"name":"keep_talking","path":"scripts/keep_talking/keep_talking.yy",},},
     {"id":{"name":"layer_alpha_reset","path":"scripts/layer_alpha_reset/layer_alpha_reset.yy",},},
     {"id":{"name":"layer_inside_set_alpha","path":"scripts/layer_inside_set_alpha/layer_inside_set_alpha.yy",},},
     {"id":{"name":"layer_outside_set_alpha","path":"scripts/layer_outside_set_alpha/layer_outside_set_alpha.yy",},},

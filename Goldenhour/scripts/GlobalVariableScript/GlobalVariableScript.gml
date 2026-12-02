@@ -90,6 +90,7 @@ global.castleLight = 0;
 global.shiftText = 0;
 global.keepWalking = false;
 global.keepTalking = false;
+global.talkFast = false;
 global.textEventChoice = 0;
 global.resumeDialogue = false;
 global.pausedSpot = 0;

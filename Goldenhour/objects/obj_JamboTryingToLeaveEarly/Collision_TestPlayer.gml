@@ -95,7 +95,7 @@ if global.playerFollowers = 1 {
 		//global.keepWalking = false;
 		
 		with TestPlayer {
-			x += 1;
+			x += 5;
 		}
 		
 		show_debug_message("FIRST")

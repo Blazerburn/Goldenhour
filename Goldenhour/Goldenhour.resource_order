@@ -345,6 +345,7 @@
     {"name":"Inventory_Holder","order":7,"path":"scripts/Inventory_Holder/Inventory_Holder.yy",},
     {"name":"Inventory_Variables","order":4,"path":"scripts/Inventory_Variables/Inventory_Variables.yy",},
     {"name":"item_info","order":11,"path":"scripts/item_info/item_info.yy",},
+    {"name":"keep_talking","order":22,"path":"scripts/keep_talking/keep_talking.yy",},
     {"name":"layer_alpha_reset","order":10,"path":"scripts/layer_alpha_reset/layer_alpha_reset.yy",},
     {"name":"layer_inside_set_alpha","order":9,"path":"scripts/layer_inside_set_alpha/layer_inside_set_alpha.yy",},
     {"name":"layer_outside_set_alpha","order":11,"path":"scripts/layer_outside_set_alpha/layer_outside_set_alpha.yy",},
