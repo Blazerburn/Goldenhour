@@ -752,6 +752,7 @@
     {"id":{"name":"spr_GeneratorPowering","path":"sprites/spr_GeneratorPowering/spr_GeneratorPowering.yy",},},
     {"id":{"name":"spr_GreenPushBox","path":"sprites/spr_GreenPushBox/spr_GreenPushBox.yy",},},
     {"id":{"name":"spr_GreenPushBoxOLD","path":"sprites/spr_GreenPushBoxOLD/spr_GreenPushBoxOLD.yy",},},
+    {"id":{"name":"spr_inv_MakeshiftAxe","path":"sprites/spr_inv_MakeshiftAxe/spr_inv_MakeshiftAxe.yy",},},
     {"id":{"name":"spr_inv_StoneCrate","path":"sprites/spr_inv_StoneCrate/spr_inv_StoneCrate.yy",},},
     {"id":{"name":"spr_JamboHeadshot","path":"sprites/spr_JamboHeadshot/spr_JamboHeadshot.yy",},},
     {"id":{"name":"spr_Lecturn","path":"sprites/spr_Lecturn/spr_Lecturn.yy",},},
