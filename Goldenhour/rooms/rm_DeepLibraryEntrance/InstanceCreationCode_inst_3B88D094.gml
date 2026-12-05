@@ -8,6 +8,6 @@
 /// @DnDArgument : "var" "goToRoom"
 /// @DnDArgument : "var_1" "playerSpawnpoint"
 /// @DnDArgument : "var_2" "playerDirection"
-goToRoom = PrincesRoom5;
+goToRoom = rm_PrinceBedroom;
 playerSpawnpoint = 2;
 playerDirection = 3;

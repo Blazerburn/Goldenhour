@@ -85,6 +85,7 @@ global.botanyVol2 = false;
 global.botanyVol3 = false;
 global.botanyVol4 = false;
 global.castleLight = 0;
+global.knowPrince = false;
 
 // Dialogue
 global.shiftText = 0;

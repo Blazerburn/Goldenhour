@@ -51,4 +51,15 @@ switch(choice_variable){
 		
 	#endregion
 	break;
+	
+	
+	case 5:
+	#region First Dialogue
+		//Line 0
+		var i = 0;
+		myText[i]		= "A chair without a back";
+		mySpeaker[i]	= id;
+		
+	#endregion
+	break;
 }

@@ -43,11 +43,11 @@
 	or room == HideoutRoom2
 	or room == BarRoom
 	or room == ParkRoom
-	or room == PrincesRoom1
+	or room == rm_PrinceLobby
 	or room == PrincesRoom2
 	or room == PrincesRoom3
 	or room == PrincesRoom4
-	or room == PrincesRoom5
+	or room == rm_PrinceBedroom
 	or room == AlleyBarRoom
 	or room == AlleyUpRoomA
 	or room == AlleyUpRoomB

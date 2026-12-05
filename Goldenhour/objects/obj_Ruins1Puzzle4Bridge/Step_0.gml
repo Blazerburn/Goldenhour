@@ -32,6 +32,7 @@ if (puzzleProgress = 1) {
 			instance_destroy(pushBoxCollision);
 			//instance_destroy(pathCollision);
 		}
+		instance_create_layer(x+8, y-16, "Instances", obj_StuckPuzzleBox)
 		instance_destroy(star)
 		instance_destroy(obj_PushableObject);
 		instance_destroy(collision);
@@ -60,6 +61,7 @@ if puzzleProgress = 2 {
 			instance_destroy(pushBoxCollision);
 			//instance_destroy(pathCollision);
 		}
+		instance_create_layer(x+8, y-16, "Instances", obj_StuckPuzzleBox)
 		instance_destroy(star)
 		instance_destroy(obj_PushableObject);
 		instance_destroy(collision);

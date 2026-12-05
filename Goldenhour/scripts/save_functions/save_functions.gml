@@ -102,8 +102,8 @@ function save_room()
 	if room == HideoutRoom2 {global.levelData.HideoutBasement = _roomStruct;};
 	if room == AlleyUpRoomA {global.levelData.UpAlley = _roomStruct;};
 	if room == ParkRoom {global.levelData.Park = _roomStruct;};
-	if room == PrincesRoom1 {global.levelData.PrinceStaircase = _roomStruct;};
-	if room == PrincesRoom5 {global.levelData.PrinceBedroom = _roomStruct;};
+	if room == rm_PrinceLobby {global.levelData.PrinceStaircase = _roomStruct;};
+	if room == rm_PrinceBedroom {global.levelData.PrinceBedroom = _roomStruct;};
 	if room == rm_PrinceEntrance {global.levelData.PrinceEntrance = _roomStruct;};
 	if room == rm_DeepLibraryEntrance {global.levelData.DeepLibraryEntrance = _roomStruct;};
 	if room == rm_DeepLibrary1 {global.levelData.DeepLibraryFall = _roomStruct;};
@@ -143,8 +143,8 @@ function load_room()
 	if room == HideoutRoom2 {_roomStruct = global.levelData.HideoutBasement;};
 	if room == AlleyUpRoomA {_roomStruct = global.levelData.UpAlley;};
 	if room == ParkRoom {_roomStruct = global.levelData.Park;};
-	if room == PrincesRoom1 {_roomStruct = global.levelData.PrinceStaircase;};
-	if room == PrincesRoom5 {_roomStruct = global.levelData.PrinceBedroom;};
+	if room == rm_PrinceLobby {_roomStruct = global.levelData.PrinceStaircase;};
+	if room == rm_PrinceBedroom {_roomStruct = global.levelData.PrinceBedroom;};
 	if room == rm_PrinceEntrance {_roomStruct = global.levelData.PrinceEntrance;};
 	if room == rm_DeepLibraryEntrance {_roomStruct = global.levelData.DeepLibraryEntrance;};
 	if room == rm_DeepLibrary1 {_roomStruct = global.levelData.DeepLibraryFall;};

@@ -10,7 +10,7 @@
 /// @DnDArgument : "var_1" "playerSpawnpoint"
 /// @DnDArgument : "var_2" "playerDirection"
 /// @DnDArgument : "var_3" "type"
-goToRoom = PrincesRoom5;
+goToRoom = rm_PrinceBedroom;
 playerSpawnpoint = 1;
 playerDirection = 1;
 type = "door";

@@ -8,7 +8,7 @@ if choice_variable = "Push" {
 	global.startPlayerDirection = 3;
 	active = false
 	choice_variable = "Destory"
-	room_goto(PrincesRoom5)
+	room_goto(rm_PrinceBedroom)
 	
 }
 else if choice_variable = "Destroy" {

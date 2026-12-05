@@ -21,7 +21,7 @@ if global.playerFollowers = 1 {
 					-1,
 					-1,
 					-1,
-					-1
+					[2, 2]
 				);
 		}
 		else {
@@ -37,7 +37,7 @@ if global.playerFollowers = 1 {
 					-1,
 					-1,
 					-1,
-					-1
+					[2, 2]
 				);
 		}
 			
@@ -66,7 +66,7 @@ if global.playerFollowers = 1 {
 					-1,
 					-1,
 					-1,
-					-1
+					[2, 0]
 				);
 		}
 		else {
@@ -82,7 +82,7 @@ if global.playerFollowers = 1 {
 					-1,
 					-1,
 					-1,
-					-1
+					[2, 0]
 				);
 		}
 			
@@ -114,7 +114,7 @@ if global.playerFollowers = 1 {
 					-1,
 					-1,
 					-1,
-					-1
+					[2, 1, 0]
 					)
 		}
 		else {
@@ -131,7 +131,7 @@ if global.playerFollowers = 1 {
 					-1,
 					-1,
 					-1,
-					-1
+					[2, 1, 0]
 					)
 		}
 		
