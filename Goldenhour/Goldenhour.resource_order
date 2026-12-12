@@ -306,6 +306,7 @@
     {"name":"rm_CastleApartmentA","order":40,"path":"rooms/rm_CastleApartmentA/rm_CastleApartmentA.yy",},
     {"name":"rm_CastleApartmentB","order":41,"path":"rooms/rm_CastleApartmentB/rm_CastleApartmentB.yy",},
     {"name":"rm_CastleApartmentC","order":42,"path":"rooms/rm_CastleApartmentC/rm_CastleApartmentC.yy",},
+    {"name":"rm_CaveSecret","order":49,"path":"rooms/rm_CaveSecret/rm_CaveSecret.yy",},
     {"name":"rm_DeepLibrary1","order":43,"path":"rooms/rm_DeepLibrary1/rm_DeepLibrary1.yy",},
     {"name":"rm_DeepLibrary2","order":44,"path":"rooms/rm_DeepLibrary2/rm_DeepLibrary2.yy",},
     {"name":"rm_DeepLibraryEntrance","order":46,"path":"rooms/rm_DeepLibraryEntrance/rm_DeepLibraryEntrance.yy",},
