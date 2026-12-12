@@ -63,6 +63,7 @@ if room == HideoutRoom2 or
 if room == rm_DeepLibrary1 or
 	room == rm_DeepLibrary2 or
 	room == rm_DeepLibraryStairs or
-	room == rm_DeepLibraryEntrance {
+	room == rm_DeepLibraryEntrance or 
+	room == CoreRoom {
 	alpha = .8
 }
