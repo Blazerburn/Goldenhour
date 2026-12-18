@@ -13,3 +13,14 @@ global.layerGrid = ds_grid_create(1, global.GRID_H);
 for (var i = 0; i < global.GRID_H; i++) {
 	global.layerGrid[# 0, i] = layer_create(layer_get_depth("sort_begin") - i);
 }
+
+global.roomLayers = true;
+with obj_static  {
+	event_user(0)
+}
+with obj_props  {
+	event_user(0)
+}
+with obj_active  {
+	event_user(0)
+}

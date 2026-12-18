@@ -10,37 +10,19 @@ switch(choice_variable){
 		myText[i]		= "You bring the box over to the thinnest part of the river";
 		mySpeaker[i]	= id;
 		
-
+		
 		//Line 1
-		i++;
-		myText[i]		= ["Push the box", "Keep the box"];
-		myTypes[i]		= 1;
-		myNextLine[i]	= [3,2];
-		myScripts[i]	= [[change_variable, id, "puzzleProgress", "1"], [change_variable, id, "choice_variable", "-1"]];
-		mySpeaker[i]	= TestPlayer;
-		
-		//Line 2
-		i++;
-		myText[i]		= "You decide to not push the box into the river for now";
-		myNextLine[i]   = -1;
-		mySpeaker[i]	= id;
-		
-		//Line 3
 		i++;
 		myText[i]		= "With a heavy shove, you push the box into the river";
 		mySpeaker[i]	= id;
 		
-		//Line 4
-		i++;
-		myText[i]		= "Splash";
-		mySpeaker[i]	= id;
 		
-		//Line 5
+		//Line 2
 		i++;
 		myText[i]		= "The box splashes into the river and wedges itself inbetween the sides";
 		mySpeaker[i]	= id;
 		
-		//Line 6
+		//Line 3
 		i++;
 		myText[i]		= "You might be able to cross it now";
 		myScripts[i]    = [change_variable, id, "choice_variable", "Push"];

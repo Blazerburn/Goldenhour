@@ -14,5 +14,5 @@ newDepth = -1000
 //shadowBelowDepth = layer_get_depth(shadowBelowID)
 if layer_exists("Light") {
 	lightID = layer_get_id("Light")
-	lightDepth = layer_get_depth(lightID) + 1
+	lightDepth = layer_get_depth(lightID) + 2
 }

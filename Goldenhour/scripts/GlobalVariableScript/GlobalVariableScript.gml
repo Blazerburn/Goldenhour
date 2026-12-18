@@ -123,5 +123,6 @@ for(var _pos = 0; _pos < 9; _pos += 1) {
 
 };
 // Other shit
+global.roomLayers = false;
 global.playerFollowers = 0;
 
