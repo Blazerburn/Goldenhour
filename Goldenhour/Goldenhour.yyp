@@ -885,6 +885,7 @@
     {"id":{"name":"TestSpriteObject","path":"sprites/TestSpriteObject/TestSpriteObject.yy",},},
     {"id":{"name":"TestSpriteObjectInventory","path":"sprites/TestSpriteObjectInventory/TestSpriteObjectInventory.yy",},},
     {"id":{"name":"TextBox","path":"sprites/TextBox/TextBox.yy",},},
+    {"id":{"name":"throne","path":"sprites/throne/throne.yy",},},
     {"id":{"name":"Tileset24","path":"sprites/Tileset24/Tileset24.yy",},},
     {"id":{"name":"TopBrokenCobbleFloor","path":"sprites/TopBrokenCobbleFloor/TopBrokenCobbleFloor.yy",},},
     {"id":{"name":"TPCollision","path":"sprites/TPCollision/TPCollision.yy",},},
