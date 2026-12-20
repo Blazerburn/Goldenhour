@@ -71,6 +71,15 @@ switch(choice_variable){
 		myText[i]		= "It doesn't seem like he has anything esle to offer to you";
 		mySpeaker[i]	= id;
 		
+		//Line 2
+		i++;
+		myText[i]		= "...";
+		mySpeaker[i]	= id;
+		
+		//Line 3
+		i++;
+		myText[i]		= "Why does he get a mouth and not you?";
+		mySpeaker[i]	= id;
 
 		//uncommenting this will make the first conversation begin again
 		//choice_variable	= -1;
@@ -185,6 +194,15 @@ switch(choice_variable){
 		myText[i]		= "It doesn't seem like he has anything esle to offer to you";
 		mySpeaker[i]	= id;
 		
+		//Line 2
+		i++;
+		myText[i]		= "...";
+		mySpeaker[i]	= id;
+		
+		//Line 3
+		i++;
+		myText[i]		= "Why does he get a mouth and not you?";
+		mySpeaker[i]	= id;
 
 		//uncommenting this will make the first conversation begin again
 		//choice_variable	= -1;
@@ -229,5 +247,38 @@ switch(choice_variable){
 		//uncommenting this will make the first conversation begin again
 		//choice_variable	= -1;
 	#endregion
+	break;
+	
+	case "Take3":
+	#region If you chose green
+		var i = 0;
+		//Line 0
+		myText[i]		= "The statue of the royal still looks down on you";
+		mySpeaker[i]	= id;
+		
+		//Line 1
+		i++;
+		myText[i]		= "This must be of that Prince you heard about";
+		mySpeaker[i]	= id;
+		
+		//Line 2
+		i++;
+		myText[i]		= "It doesn't seem like he has anything esle to offer to you";
+		mySpeaker[i]	= id;
+		
+		//Line 3
+		i++;
+		myText[i]		= "...";
+		mySpeaker[i]	= id;
+		
+		//Line 4
+		i++;
+		myText[i]		= "Why does he get a mouth and not you?";
+		mySpeaker[i]	= id;
+
+		//uncommenting this will make the first conversation begin again
+		//choice_variable	= -1;
+	#endregion
+	
 	break;
 }

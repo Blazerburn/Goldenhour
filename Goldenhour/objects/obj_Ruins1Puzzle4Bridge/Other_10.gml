@@ -14,6 +14,7 @@ switch(choice_variable){
 		//Line 1
 		i++;
 		myText[i]		= "With a heavy shove, you push the box into the river";
+		myScripts[i]    = [change_variable, id, "puzzleProgress", "1"];
 		mySpeaker[i]	= id;
 		
 		
@@ -25,7 +26,6 @@ switch(choice_variable){
 		//Line 3
 		i++;
 		myText[i]		= "You might be able to cross it now";
-		myScripts[i]    = [change_variable, id, "choice_variable", "Push"];
 		mySpeaker[i]	= id;
 
 		#endregion

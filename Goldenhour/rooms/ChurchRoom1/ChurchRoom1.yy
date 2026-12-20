@@ -150,9 +150,9 @@
           4,0,50,102,124,-15,-2147483648,2,0,126,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_P_RuinBrickWall","path":"tilesets/tile_P_RuinBrickWall/tile_P_RuinBrickWall.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"FloorDetails","depth":1500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"FloorDetails","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":8,"SerialiseWidth":18,"TileCompressedData":[
-          -59,-2147483648,1,28,-6,-2147483648,1,19,-12,-2147483648,1,19,-3,-2147483648,1,8,-10,-2147483648,1,18,
-          -9,-2147483648,1,20,-8,-2147483648,1,19,-4,-2147483648,1,28,-9,-2147483648,1,27,-10,-2147483648,1,27,
-          -4,-2147483648,
+          -40,-2147483648,-3,0,1,-2147483648,-4,0,-10,-2147483648,-10,0,-7,-2147483648,-8,0,1,6,-4,0,-5,-2147483648,
+          -2,0,1,22,-4,0,-3,-2147483648,-2,0,2,15,0,-3,-2147483648,-10,0,2,-2147483648,15,-3,0,-2,-2147483648,
+          -3,0,4,23,-2147483648,-2147483648,21,-8,0,-2,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_RuinFloors","path":"tilesets/tile_RuinFloors/tile_RuinFloors.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Floor","depth":1600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Floor","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":8,"SerialiseWidth":18,"TileCompressedData":[
           -57,-2147483648,12,1,2,1,2,1,2,1,2,1,2,1,2,-6,-2147483648,12,9,10,9,10,9,10,9,10,9,10,9,10,-4,-2147483648,

@@ -1,4 +1,8 @@
 
+if global.roomLayers = true {
+	update_layer()
+}
+
 if activation = 1 {
 	sprite_index = anim_GateOpening
 	activation = 2;

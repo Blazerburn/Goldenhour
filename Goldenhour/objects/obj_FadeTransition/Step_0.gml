@@ -21,7 +21,7 @@ if fadeOut = true {
 	if alpha = 0 {
 		instance_destroy()
 	}
-	if alpha <= .75 {
+	if alpha <= .5 {
 		global.Immobilize = 0;
 	}
 	else {
@@ -29,4 +29,3 @@ if fadeOut = true {
 	}
 }
 
-show_debug_message(alpha)

@@ -1,4 +1,4 @@
-update_layer()
+
 
 var _collision = instance_create_layer(x-6, y+24, "Collisions", TestWall)
 with _collision {

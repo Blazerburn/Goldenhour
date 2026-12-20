@@ -1,7 +1,8 @@
 event_inherited(); //so it will inherit from par_speaker
 
 puzzleProgress = 0;
-
+box = instance_create_layer(x-16, y-16, "Instances", obj_PushableProp)
+star = instance_create_layer(x-12, y-12, "Instances", obj_twinkle)
 
 //-------DIALOGUE STUFF
 

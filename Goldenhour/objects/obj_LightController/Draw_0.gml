@@ -115,6 +115,12 @@ if (surface_exists(masksurf)) {
 					draw_sprite_ext(spr_SaveDoorLightLIGHT, 0, x - _cx, y - _cy, 1, 1, 0, c_white, 1);
 				}
 				break;
+			
+			case obj_RuinsTreeLight:
+				with obj_RuinsTreeLight {
+					draw_sprite_ext(spr_RuinsTreeLight, image_index, x - _cx, y - _cy, 1, 1, 0, c_white, 1);
+				}
+				break;
 		}
 	}
 	

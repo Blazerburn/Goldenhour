@@ -1,6 +1,6 @@
 event_inherited(); //so it will inherit from par_speaker
 
-update_layer();
+
 
 if choice_variable = "Push" {
 	global.libraryDoorOpen = 1;

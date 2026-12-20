@@ -3,4 +3,3 @@
 image_index = global.saveDoor
 sound = false;
 
-update_layer()

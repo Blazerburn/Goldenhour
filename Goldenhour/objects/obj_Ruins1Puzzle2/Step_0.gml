@@ -1,6 +1,8 @@
 event_inherited(); //so it will inherit from par_speaker
 
-update_layer()
+if global.roomLayers = true {
+	update_layer()
+}
 
 if(puzzleProgress == 1)
 {

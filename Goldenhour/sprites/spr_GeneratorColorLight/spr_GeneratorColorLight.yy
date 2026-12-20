@@ -4,7 +4,7 @@
   "bboxMode":0,
   "bbox_bottom":127,
   "bbox_left":0,
-  "bbox_right":191,
+  "bbox_right":188,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -19,7 +19,9 @@
   "height":128,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"f3528e68-6da1-482b-b787-00f0f3ae4014","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"f3528e68-6da1-482b-b787-00f0f3ae4014","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"5e1e6e01-6810-4165-a84c-f71a3cf585ab","blendMode":0,"displayName":"default","isLocked":false,"name":"5e1e6e01-6810-4165-a84c-f71a3cf585ab","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"8cd70299-0730-4b2f-aebf-44f5bbcc6943","blendMode":0,"displayName":"Layer 4","isLocked":false,"name":"8cd70299-0730-4b2f-aebf-44f5bbcc6943","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
   ],
   "name":"spr_GeneratorColorLight",
   "nineSlice":null,

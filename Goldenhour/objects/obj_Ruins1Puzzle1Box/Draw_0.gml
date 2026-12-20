@@ -1,11 +1,5 @@
 
 
-if(puzzleProgress == 0)
-{
-	draw_sprite(PushBoxB, 0, x - 16, y - 16);
-	draw_self();
-}
-
 if(puzzleProgress == 1)
 {
 	if !(instance_exists(obj_PushableObject)) {
@@ -16,6 +10,8 @@ if(puzzleProgress == 1)
 		interactedBoxID = id
 	}*/
 	instance_deactivate_object(collision);
+	instance_deactivate_object(box);
+	instance_deactivate_object(star);
 	instance_deactivate_object(self);
 }
 

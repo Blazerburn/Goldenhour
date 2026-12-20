@@ -24,7 +24,7 @@ choice_variable		= -1;	//the variable we change depending on the player's choice
 
 
 
-update_layer()
+
 
 collision = instance_create_layer(x - 12, y + 20, "Collisions", TestWall)
 

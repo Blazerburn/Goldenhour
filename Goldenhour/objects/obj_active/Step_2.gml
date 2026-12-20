@@ -1,7 +1,7 @@
 /// @description Insert description here
 // You can write your code in this editor
-show_debug_message(update)
-if update = true {
+//show_debug_message(update)
+if global.roomLayers = true {
 	if (y != yprevious) {
 		if (y >= 0 && y < room_height - 8) {
 			update_layer()

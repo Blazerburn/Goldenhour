@@ -5,3 +5,7 @@ if sprite_index = spr_SaveDoorExiting {
 		sound = true;
 	}
 }
+
+if global.roomLayers = true {
+	update_layer()
+}
