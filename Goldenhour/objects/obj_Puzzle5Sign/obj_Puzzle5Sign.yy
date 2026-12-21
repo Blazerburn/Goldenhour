@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_StoneSignOff",
-    "path":"sprites/spr_StoneSignOff/spr_StoneSignOff.yy",
+    "name":"spr_StoneSignWallOff",
+    "path":"sprites/spr_StoneSignWallOff/spr_StoneSignWallOff.yy",
   },
   "spriteMaskId":null,
   "tags":[

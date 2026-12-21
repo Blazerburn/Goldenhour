@@ -42,5 +42,5 @@
   "tags":[
     "Interactable",
   ],
-  "visible":false,
+  "visible":true,
 }

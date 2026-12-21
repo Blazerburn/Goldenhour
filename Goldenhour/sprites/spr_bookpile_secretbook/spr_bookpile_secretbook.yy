@@ -1,10 +1,10 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_bookpile_secretbook",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":126,
-  "bbox_left":2,
-  "bbox_right":125,
+  "bbox_left":30,
+  "bbox_right":98,
   "bbox_top":24,
   "collisionKind":1,
   "collisionTolerance":0,

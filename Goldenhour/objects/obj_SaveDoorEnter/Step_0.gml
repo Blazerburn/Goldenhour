@@ -2,6 +2,9 @@
 // You can write your code in this editor
 event_inherited();
 
+shiftX = intX + 16 - x
+shiftY = intY - y
+
 var _vol = global.sfxVolume * global.masterVolume
 if puzzleProgress = 4 {
 	audio_play_sound(sfx_DoorOpening, 5, false, _vol)

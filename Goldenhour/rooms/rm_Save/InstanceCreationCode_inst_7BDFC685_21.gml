@@ -28,8 +28,8 @@ else{	/// @DnDAction : YoYo Games.Common.If_Variable
 		/// @DnDHash : 4843F3DE
 		/// @DnDParent : 5C63F3BF
 		/// @DnDArgument : "xpos" "432"
-		/// @DnDArgument : "ypos" "512"
+		/// @DnDArgument : "ypos" "500"
 		/// @DnDArgument : "objectid" "TestPlayer"
 		/// @DnDArgument : "layer" ""Player""
 		/// @DnDSaveInfo : "objectid" "TestPlayer"
-		instance_create_layer(432, 512, "Player", TestPlayer);}}
+		instance_create_layer(432, 500, "Player", TestPlayer);}}

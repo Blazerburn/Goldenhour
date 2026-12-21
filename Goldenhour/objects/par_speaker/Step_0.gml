@@ -1,4 +1,6 @@
 var dr = detection_radius;
+var xdr = xdetection_radius
+var ydr = ydetection_radius
 if(instance_exists(playerobject)) {
 if(global.inventoryOpen == 0)
 {
@@ -9,8 +11,8 @@ if global.cutscene = false {
 if active = true {
 if(global.Talking == 0)
 {
-if(point_in_rectangle(playerobject.x, playerobject.y, x-dr*xscale, y-dr*yscale, x+dr*xscale, y+dr*yscale) 
-|| point_in_rectangle(playerobject.x, playerobject.y+16, x-dr*xscale, y-dr*yscale, x+dr*xscale, y+dr*yscale)){
+if(point_in_rectangle(playerobject.x, playerobject.y, x-xdr+shiftX, y-ydr+shiftY, x+xdr+shiftX, y+ydr+shiftY) 
+|| point_in_rectangle(playerobject.x, playerobject.y+16, x-xdr+shiftX, y-ydr+shiftY, x+xdr+shiftX, y+ydr+shiftY)){
 	if (playerobject == TestPlayer) {
 		if (global.pushingBox == 0) {
 			
