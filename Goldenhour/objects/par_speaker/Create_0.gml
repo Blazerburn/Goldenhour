@@ -13,8 +13,11 @@ shiftY = 0
 playerobject = TestPlayer;
 interact_key = global.interactKey;
 detection_radius = (32 /** sizeScale) * (sizeScale / (sizeScale + (sizeScale/2))*/)
-xdetection_radius = (32 * xsizeScale) * (xsizeScale / (xsizeScale + (xsizeScale/2)))
+xdetection_radius = (40 * xsizeScale) * (xsizeScale / (xsizeScale + (xsizeScale/2)))
 ydetection_radius = (32 * ysizeScale) * (ysizeScale / (ysizeScale + (ysizeScale/2)))
+if xdetection_radius <= 24 or is_nan(xdetection_radius) = true { xdetection_radius = 24 }
+if ydetection_radius <= 24 or is_nan(ydetection_radius) = true { ydetection_radius = 24 }
+
 active = true;
 
 myVoice			= snd_voice1;

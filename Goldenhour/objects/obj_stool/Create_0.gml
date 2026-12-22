@@ -1,6 +1,6 @@
 event_inherited(); //so it will inherit from par_speaker
 
-update_layer()
+//update_layer()
 
 
 var _frame = image_index
@@ -9,7 +9,7 @@ with (_stool) {
 	choice_variable = _frame
 }
 
-var _collision = instance_create_layer(x-6, y+24, "Collisions", TestWall)
+var _collision = instance_create_layer(x-6, y+22, "Collisions", TestWall)
 with _collision {
 	image_xscale = .2
 	image_yscale = .1

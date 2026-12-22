@@ -12,7 +12,10 @@
     "name":"DepthObjects",
     "path":"folders/Objects/Depth/DepthObjects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_static",
+    "path":"objects/obj_static/obj_static.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

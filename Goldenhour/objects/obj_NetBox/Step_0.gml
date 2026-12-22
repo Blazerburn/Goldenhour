@@ -1,2 +1,2 @@
-if puzzleProgress = 0 {
+/*if puzzleProgress = 0 {
 update_layer() }

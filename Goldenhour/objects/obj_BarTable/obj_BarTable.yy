@@ -12,8 +12,8 @@
     "path":"folders/Objects/Interactables/Ruins.yy",
   },
   "parentObjectId":{
-    "name":"obj_props",
-    "path":"objects/obj_props/obj_props.yy",
+    "name":"obj_static",
+    "path":"objects/obj_static/obj_static.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

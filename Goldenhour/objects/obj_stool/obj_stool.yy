@@ -13,10 +13,7 @@
     "name":"DepthObjects",
     "path":"folders/Objects/Depth/DepthObjects.yy",
   },
-  "parentObjectId":{
-    "name":"obj_props",
-    "path":"objects/obj_props/obj_props.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

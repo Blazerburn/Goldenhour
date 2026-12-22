@@ -1,6 +1,6 @@
 event_inherited(); //so it will inherit from par_speaker
 
-update_layer()
+
 
 //-------DIALOGUE STUFF
 
@@ -20,5 +20,6 @@ myPortraitIdle		= -1;
 puzzleProgress      = 0;
 choice_variable		= 0;	//the variable we change depending on the player's choice in dialogue
 
-detection_radius = 16;
+xdetection_radius = 16
+ydetection_radius = 16
 

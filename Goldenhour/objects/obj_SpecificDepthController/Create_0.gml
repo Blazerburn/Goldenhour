@@ -15,4 +15,5 @@ newDepth = -1000
 if layer_exists("Light") {
 	lightID = layer_get_id("Light")
 	lightDepth = layer_get_depth(lightID) + 2
+	show_debug_message(lightDepth)
 }
