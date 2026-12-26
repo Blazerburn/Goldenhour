@@ -51,7 +51,7 @@ switch(choice_variable){
 		
 		//Line 11
 		i++;
-		myText[i]		= "What is even happening?";
+		myText[i]		= "What is this place?";
 		mySpeaker[i]	= TestPlayer;
 		
 	#endregion

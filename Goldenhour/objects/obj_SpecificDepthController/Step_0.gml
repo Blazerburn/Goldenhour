@@ -1,6 +1,6 @@
 /// @description Insert description here
 // You can write your code in this editor
-show_debug_message(lightDepth)
+
 if colliding = 0 {
 	layer_depth(layerID, oldDepth)
 	if layer_exists("PerspectiveBuilding2") {

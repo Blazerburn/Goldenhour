@@ -31,7 +31,7 @@ switch(choice_variable){
 		myText[i]		= ["Take the Strange Gel", "Leave it"];
 		myTypes[i]		= 1;
 		myNextLine[i]	= [5,10];
-		myScripts[i]	= [[add_item, 0, "Strange Gel", StrangeGel, "Strange Gel", 5], [change_variable, id, "choice_variable", "Leave"]];
+		myScripts[i]	= [[add_item, 0, "Strange Gel", StrangeGel_UPD, "Strange Gel", 5], [change_variable, id, "choice_variable", "Leave"]];
 		mySpeaker[i]	= TestPlayer;
 		
 
@@ -101,7 +101,7 @@ switch(choice_variable){
 		myText[i]		= ["Take the Strange Gel", "Leave it"];
 		myTypes[i]		= 1;
 		myNextLine[i]	= [2,7];
-		myScripts[i]	= [[add_item, 0, "Strange Gel", StrangeGel, "Strange Gel", 5], [change_variable, id, "choice_variable", "Leave"]];
+		myScripts[i]	= [[add_item, 0, "Strange Gel", StrangeGel_UPD, "Strange Gel", 5], [change_variable, id, "choice_variable", "Leave"]];
 		mySpeaker[i]	= TestPlayer;
 
 		//Line 2

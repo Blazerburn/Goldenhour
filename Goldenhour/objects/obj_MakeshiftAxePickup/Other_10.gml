@@ -45,7 +45,7 @@ switch(choice_variable){
 		myTypes[i]		= 1;
 		myNextLine[i]	= [7,10];
 		myTextCol[i]	= [9,c_aqua, 22,c_white];
-		myScripts[i]	= [[add_item, 0, "Makeshift Axe", MakeshiftAxe, "Makeshift Axe", 1], [change_variable, id, "choice_variable", "Leave"]];
+		myScripts[i]	= [[add_item, 0, "Makeshift Axe", spr_inv_MakeshiftAxe, "Makeshift Axe", 1], [change_variable, id, "choice_variable", "Leave"]];
 		mySpeaker[i]	= TestPlayer;
 
 		//Line 7

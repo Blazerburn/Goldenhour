@@ -144,7 +144,7 @@ if(global.combining == 1)
 		itemCombineType1 = 0;
 		itemCombineType2 = 0;
 	
-		add_item(0, "Makeshift Axe", MakeshiftAxe, "Makeshift Axe", 1);
+		add_item(0, "Makeshift Axe", spr_inv_MakeshiftAxe, "Makeshift Axe", 1);
 	
 	
 			create_textevent(
