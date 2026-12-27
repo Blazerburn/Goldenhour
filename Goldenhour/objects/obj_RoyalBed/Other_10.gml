@@ -12,7 +12,7 @@ switch(choice_variable){
 		
 		//Line 1
 		i++
-		myText[i]		= "The blankets and sheets have been torn up someone";
+		myText[i]		= "The blankets and sheets have been torn up";
 		mySpeaker[i]	= id;
 		
 		//Line 2
@@ -56,7 +56,7 @@ switch(choice_variable){
 		
 		//Line 1
 		i++
-		myText[i]		= "The blankets and sheets have been torn up someone";
+		myText[i]		= "The blankets and sheets have been torn up";
 		mySpeaker[i]	= id;
 		
 		//Line 2

@@ -32,12 +32,7 @@ switch(choice_variable){
 		
 		//Line 5
 		i++;
-		myText[i]		= "Trying to take away from MY puzzle!";
-		mySpeaker[i]	= id;
-		
-		//Line 6
-		i++;
-		myText[i]		= "Anyways uh... enjoy the puzzle!'";
+		myText[i]		= "Trying to take away from MY puzzle!'";
 		mySpeaker[i]	= id;
 		
 		

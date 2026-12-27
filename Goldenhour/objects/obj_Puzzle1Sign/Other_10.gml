@@ -13,7 +13,7 @@ switch(choice_variable){
 		
 		//Line 1
 		i++;
-		myText[i]		= "Only if you have not become Fey could you possibly solve these!";
+		myText[i]		= "Only if you have not become Fey could you possibly solve these!'";
 		mySpeaker[i]	= id;
 		
 		//Line 2
@@ -39,7 +39,7 @@ switch(choice_variable){
 		
 		//Line 1
 		i++;
-		myText[i]		= "Only if you have not become Fey could you possibly solve these!";
+		myText[i]		= "Only if you have not become Fey could you possibly solve these!'";
 		mySpeaker[i]	= id;
 	#endregion
 	break;

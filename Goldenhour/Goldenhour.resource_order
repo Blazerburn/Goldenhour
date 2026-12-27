@@ -493,6 +493,7 @@
     {"name":"CondiHeadshotThinking","order":8,"path":"sprites/CondiHeadshotThinking/CondiHeadshotThinking.yy",},
     {"name":"CondiHour1Reference","order":17,"path":"sprites/CondiHour1Reference/CondiHour1Reference.yy",},
     {"name":"cut_Blue","order":1,"path":"sprites/cut_Blue/cut_Blue.yy",},
+    {"name":"cut_IntroSketch","order":2,"path":"sprites/cut_IntroSketch/cut_IntroSketch.yy",},
     {"name":"cut_JamboFallWIP","order":1,"path":"sprites/cut_JamboFallWIP/cut_JamboFallWIP.yy",},
     {"name":"cut_Rainbow","order":2,"path":"sprites/cut_Rainbow/cut_Rainbow.yy",},
     {"name":"Door1","order":2,"path":"sprites/Door1/Door1.yy",},

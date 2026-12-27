@@ -30,6 +30,11 @@ switch(choice_variable){
 		myText[i]		= "More boxes is what makes a true puzzle";
 		mySpeaker[i]	= id;
 		
+		//Line 5
+		i++;
+		myText[i]		= "Good luck against my FINAL PUZZLE'";
+		mySpeaker[i]	= id;
+		
 		
 	#endregion
 	break;
