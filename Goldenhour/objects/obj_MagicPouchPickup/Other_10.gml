@@ -7,7 +7,7 @@ switch(choice_variable){
 	#region First Dialogue
 		//Line 0
 		var i = 0;
-		myText[i]		= "There's a small pouch on the table";
+		myText[i]		= "There's a small pouch resting on one of the pews";
 		mySpeaker[i]	= id;
 
 		
@@ -35,13 +35,13 @@ switch(choice_variable){
 		//Line 7
 		i++;
 		myText[i]		= "You got the Magic Pouch!";
-		myNextLine[i]   = -1;
 		myScripts[i]    = [change_variable, id, "choice_variable", "Take"];
 		mySpeaker[i]	= id;
 		
 		//Line 8
 		i++;
 		myText[i]		= "Press tab to look inside of it!";
+		myTextCol[i]	= [6,c_aqua, 10,c_white];
 		mySpeaker[i]	= id;
 
 		#endregion

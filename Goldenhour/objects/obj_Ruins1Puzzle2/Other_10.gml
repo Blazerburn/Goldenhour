@@ -7,12 +7,12 @@ switch(choice_variable){
 	#region First Dialogue
 		//Line 0
 		var i = 0;
-		myText[i]		= "One of the boxes that I can push has been tied down by a net";
+		myText[i]		= "One of the boxes that you can push has been tied down by a net";
 		mySpeaker[i]	= id;
 		
 		//Line 1
 		i++;
-		myText[i]		= "If I had something sharp, I might be able to cut it";
+		myText[i]		= "If you had something sharp, you might be able to cut it";
 		mySpeaker[i]	= id;
 		
 
@@ -30,6 +30,7 @@ switch(choice_variable){
 		myText[i]		= "You leave the tied down box for now";
 		mySpeaker[i]	= id;
 		
+		#endregion
 	break;
 	
 	
@@ -53,5 +54,25 @@ switch(choice_variable){
 		//choice_variable	= -1;
 	#endregion
 	
+	break;
+	
+	case "No":
+	#region First Dialogue
+		//Line 0
+		var i = 0;
+		myText[i]		= "One of the boxes that you can push has been tied down by a net";
+		mySpeaker[i]	= id;
+		
+		//Line 1
+		i++;
+		myText[i]		= "If you had something sharp, you might be able to cut it";
+		mySpeaker[i]	= id;
+
+		//Line 3
+		i++;
+		myText[i]		= "Unfortunately you don't have anything";
+		mySpeaker[i]	= id;
+		
+		#endregion
 	break;
 }

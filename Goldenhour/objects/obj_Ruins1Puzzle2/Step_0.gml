@@ -1,5 +1,12 @@
 event_inherited(); //so it will inherit from par_speaker
 
+if global.inventoryBag = false {
+	choice_variable = "No"
+}
+else if global.inventoryBag = true and choice_variable != "Leave" {
+	choice_variable		= -1;
+}
+
 if global.roomLayers = true {
 	update_layer()
 }

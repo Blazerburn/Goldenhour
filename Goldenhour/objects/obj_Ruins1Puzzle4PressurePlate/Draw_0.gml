@@ -7,8 +7,12 @@ if (puzzleProgress == -1) {
 
 if(puzzleProgress == 0)
 {
-	draw_self()
-	
+	//draw_self()
+	if created = false {
+		show_debug_message("TWINKLE")
+		twinkle = instance_create_layer(x-8, y-8, "Box", obj_twinkle)
+		created = true
+	}
 }
 
 if(puzzleProgress == 1 or puzzleProgress == 2)
@@ -32,6 +36,7 @@ if(puzzleProgress == 1 or puzzleProgress == 2)
 		collision = instance_create_layer(x-8, y-8, "Collisions", TestWall)
 		collision.image_xscale = .25
 		collision.image_yscale = .25
+		instance_destroy(twinkle)
 		choice = true;
 	}
 	

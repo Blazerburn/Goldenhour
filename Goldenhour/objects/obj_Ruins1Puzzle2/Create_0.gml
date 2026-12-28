@@ -20,8 +20,8 @@ myPortraitIdle		= -1;
 
 //-------OTHER
 
-choice_variable		= -1;	//the variable we change depending on the player's choice in dialogue
 
+choice_variable		= -1;
 
 
 box = instance_create_layer(x, y-14, "Instances", obj_NetBox)

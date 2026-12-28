@@ -26,5 +26,6 @@ sequence = 0;
 
 collision = 0;
 
-
+created = false;
+twinkle = 0;
 
