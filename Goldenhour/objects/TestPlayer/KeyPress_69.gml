@@ -19,6 +19,6 @@ show_debug_message(global.lay_alpha);*/
 
 //global.knowPrince = true;
 
-global.inventoryBag = true;
+//global.inventoryBag = true;
 
 //room_goto(CastleEntrance)

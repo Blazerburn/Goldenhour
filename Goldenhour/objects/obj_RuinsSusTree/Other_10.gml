@@ -13,4 +13,14 @@ switch(choice_variable){
 	#endregion
 	break;
 	
+	case 0:
+	#region First Dialogue
+		//Line 0
+		var i = 0;
+		myText[i]		= "Something is wrong with this tree...";
+		mySpeaker[i]	= id;
+
+	#endregion
+	break;
+	
 }

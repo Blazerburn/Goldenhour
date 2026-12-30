@@ -17,6 +17,8 @@ if(global.combining == 1)
 								
 		remove_item(itemCombinePos1);
 		remove_item(itemCombinePos2);
+		
+		change_item(itemStrangeGel, StrangeGel_UPD2)
 	
 	itemCombineSelect1 = 0;
 	itemCombineSelect2 = 0;
@@ -55,6 +57,8 @@ if(global.combining == 1)
 		with(TestPlayer) {
 			remove_item(itemCombinePos1);
 			remove_item(itemCombinePos2);
+			
+			change_item(itemStrangeGel, StrangeGel_UPD3)
 	
 	
 	
@@ -94,8 +98,8 @@ if(global.combining == 1)
 		with(TestPlayer) {
 			remove_item(itemCombinePos1);
 			remove_item(itemCombinePos2);
-	
-	
+			
+			
 	
 		itemCombineSelect1 = 0;
 		itemCombineSelect2 = 0;

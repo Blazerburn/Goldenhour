@@ -9,7 +9,7 @@ if global.menuOpen = false {
 if global.animating = false {
 if global.cutscene = false {
 if active = true {
-if(global.Talking == 0)
+if(global.Talking == 0 and global.recentlyInteracted = 0)
 {
 if(point_in_rectangle(playerobject.x, playerobject.y, x-xdr+shiftX, y-ydr+shiftY, x+xdr+shiftX, y+ydr+shiftY) 
 || point_in_rectangle(playerobject.x, playerobject.y+16, x-xdr+shiftX, y-ydr+shiftY, x+xdr+shiftX, y+ydr+shiftY)){

@@ -7,12 +7,17 @@ switch(choice_variable){
 	#region First Dialogue
 		//Line 0
 		var i = 0;
-		myText[i]		= "The pile of books that you fell on";
+		myText[i]		= "Wow that's a big chair";
 		mySpeaker[i]	= id;
 		
 		//Line 1
 		i++;
-		myText[i]		= "None of the books grab your attention like the book you already picked up";
+		myText[i]		= "Probably a throne";
+		mySpeaker[i]	= id;
+		
+		//Line 1
+		i++;
+		myText[i]		= "You have to stop yourself from sitting in it";
 		mySpeaker[i]	= id;
 		
 	#endregion

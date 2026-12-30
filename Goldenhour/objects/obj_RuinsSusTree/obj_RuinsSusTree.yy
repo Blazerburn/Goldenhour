@@ -10,8 +10,8 @@
   "name":"obj_RuinsSusTree",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Ruins",
+    "path":"folders/Objects/Interactables/Ruins.yy",
   },
   "parentObjectId":{
     "name":"par_speaker",
