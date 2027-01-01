@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sng_OhTheJoy",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":70.588234,
+  "exportDir":"",
+  "name":"sng_OhTheJoy",
+  "parent":{
+    "name":"Character Themes",
+    "path":"folders/Sounds/Music/Character Themes.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sng_OhTheJoy.ogg",
+  "volume":1.0,
+}

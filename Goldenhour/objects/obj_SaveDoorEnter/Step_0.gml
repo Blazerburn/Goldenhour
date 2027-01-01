@@ -2,6 +2,9 @@
 // You can write your code in this editor
 event_inherited();
 
+
+
+
 shiftX = intX + 16 - x
 shiftY = intY - y
 

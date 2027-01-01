@@ -79,7 +79,7 @@ switch(choice_variable){
 		
 		//Line 5
 		i++;
-		myText[i]		= "This sign and all the ruins you see are apart of a preservation effort, please don't disturb them";
+		myText[i]		= "'This sign and all the ruins you see are apart of a preservation effort, please don't disturb them'";
 		mySpeaker[i]	= id;
 		
 		//Line 6

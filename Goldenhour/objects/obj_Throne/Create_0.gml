@@ -18,4 +18,10 @@ myPortraitIdle		= -1;
 //-------OTHER
 
 puzzleProgress      = 0;
-choice_variable		= -1;	//the variable we change depending on the player's choice in dialogue
+
+if global.knowPrince = false {
+	choice_variable		= -1;	//the variable we change depending on the player's choice in dialogue
+}
+else if global.knowPrince = true {
+	choice_variable = 0;
+}

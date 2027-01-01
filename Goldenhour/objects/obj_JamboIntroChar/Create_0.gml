@@ -1,5 +1,7 @@
 puzzleProgress = 0;
 
+set_song_ingame(sng_OhTheJoy, 15, 0, 0)
+
 create_textevent(
 			["Ow...", 
 			"Um, hello?",
@@ -23,7 +25,7 @@ create_textevent(
 			-1,
 			-1,
 			[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, [change_variable, id, "puzzleProgress", "1"]],
-			-1,
+			[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, [81, c_lavender, 91, c_white], -1, -1, -1],
 			-1,
 			-1,
 			[4, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0],

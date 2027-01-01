@@ -13,5 +13,7 @@ else
 	global.textEventChoice = 0
 	global.keepWalking = false
 	global.keepTalking = false
+	show_debug_message("TEXT GONE")
+	
 	instance_destroy(self)
 }

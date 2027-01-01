@@ -34,9 +34,9 @@ if room == StreetRoom1 or
 // Inside Castle
 if room == HideoutRoom1 or
 	room == rm_PrinceLobby or
-	room == PrincesRoom2 or
-	room == PrincesRoom3 or
-	room == PrincesRoom4 or
+	room == rm_PrinceHallway or
+	room == rm_PrinceDining or
+	room == rm_PrinceThrone or
 	room == rm_PrinceBedroom or
 	room == rm_PrinceEntrance or
 	room == rm_CastleApartmentA or

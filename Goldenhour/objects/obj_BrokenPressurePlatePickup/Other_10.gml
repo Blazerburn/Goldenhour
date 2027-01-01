@@ -41,11 +41,7 @@ switch(choice_variable){
 		i++;
 		myText[i]		= "You decide to leave the broken pressure plate pieces for now";
 		mySpeaker[i]	= id;
-		
-		//Line 6
-		i++;
-		myText[i]		= "You might need to grab these pieces to fix them though";
-		mySpeaker[i]	= id;
+
 		#endregion
 	break;
 	
@@ -58,7 +54,7 @@ switch(choice_variable){
 		
 		//Line 1
 		i++;
-		myText[i]		= "There's a sturdy wire poking out of the ground that connected to the pressure plate";
+		myText[i]		= "There's a sturdy wire poking out of the ground that's connected to the pressure plate";
 		mySpeaker[i]	= id;
 		
 		//Line 2

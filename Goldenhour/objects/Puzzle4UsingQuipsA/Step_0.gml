@@ -50,6 +50,27 @@ if(global.recentlyInteracted == 0)
 			
 				exit;
 }
+
+	if(global.itemWrongType == itemBrokenGlassShard)
+{
+	create_textevent(
+	["You try to cut the crack with the glass", 
+	"It doesn't really work"],
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+);
+			
+				global.itemCheck = 0;
+			
+				exit;
+}
 		
 			if(global.itemWrongType == itemCrystallineHammer)
 {

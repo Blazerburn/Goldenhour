@@ -13,7 +13,7 @@ switch(choice_variable){
 		
 		//Line 1
 		i++;
-		myText[i]		= "You blow off the dust on the pages";
+		myText[i]		= "You wipe off the dust on the pages";
 		mySpeaker[i]	= id;
 		
 		//Line 2

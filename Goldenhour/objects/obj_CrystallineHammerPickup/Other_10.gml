@@ -43,6 +43,7 @@ switch(choice_variable){
 		i++;
 		myText[i]		= "You grab the crystal hammer and put it into your pouch";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [14, c_yellow, 29, c_white];
 		
 		//Line 7
 		i++;
@@ -50,12 +51,14 @@ switch(choice_variable){
 		myNextLine[i]   = -1;
 		myScripts[i]    = [change_variable, id, "choice_variable", "Take"];
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [12, c_yellow, 27, c_white];
 
 
 		//Line 8
 		i++;
 		myText[i]		= "You decide to leave the crystal hammer for now";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [24, c_yellow, 39, c_white];
 		#endregion
 	break;
 	
@@ -93,6 +96,7 @@ switch(choice_variable){
 		//Line 0
 		myText[i]		= "The crystal hammer is still at the base of this royal";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [4, c_yellow, 19, c_white];
 		
 		
 		//Line 1
@@ -103,23 +107,26 @@ switch(choice_variable){
 		myScripts[i]	= [[add_item, 0, "Crystal Hammer", spr_CrystallineHammer, "Crystal Hammer", 1], [change_variable, id, "choice_variable", "Leave"]];
 		mySpeaker[i]	= TestPlayer;
 		
-		//Line 2
+		//Line 6
 		i++;
 		myText[i]		= "You grab the crystal hammer and put it into your pouch";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [14, c_yellow, 29, c_white];
 		
-		//Line 3
+		//Line 7
 		i++;
 		myText[i]		= "You got the Crystal Hammer!";
 		myNextLine[i]   = -1;
 		myScripts[i]    = [change_variable, id, "choice_variable", "Take"];
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [12, c_yellow, 27, c_white];
 
 
-		//Line 4
+		//Line 8
 		i++;
 		myText[i]		= "You decide to leave the crystal hammer for now";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [24, c_yellow, 39, c_white];
 		
 		//uncommenting this will make the first conversation begin again
 		//choice_variable	= -1;
@@ -166,19 +173,22 @@ switch(choice_variable){
 		i++;
 		myText[i]		= "You grab the crystal hammer and put it into your pouch";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [14, c_yellow, 29, c_white];
 		
 		//Line 7
 		i++;
 		myText[i]		= "You got the Crystal Hammer!";
 		myNextLine[i]   = -1;
-		myScripts[i]    = [change_variable, id, "choice_variable", "Take2"];
+		myScripts[i]    = [change_variable, id, "choice_variable", "Take"];
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [12, c_yellow, 27, c_white];
 
 
 		//Line 8
 		i++;
 		myText[i]		= "You decide to leave the crystal hammer for now";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [24, c_yellow, 39, c_white];
 		#endregion
 	break;
 	
@@ -226,23 +236,26 @@ switch(choice_variable){
 		myScripts[i]	= [[add_item, 0, "Crystal Hammer", spr_CrystallineHammer, "Crystal Hammer", 1], [change_variable, id, "choice_variable", "Leave2"]];
 		mySpeaker[i]	= TestPlayer;
 		
-		//Line 2
+		//Line 6
 		i++;
 		myText[i]		= "You grab the crystal hammer and put it into your pouch";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [14, c_yellow, 29, c_white];
 		
-		//Line 3
+		//Line 7
 		i++;
 		myText[i]		= "You got the Crystal Hammer!";
 		myNextLine[i]   = -1;
-		myScripts[i]    = [change_variable, id, "choice_variable", "Take2"];
+		myScripts[i]    = [change_variable, id, "choice_variable", "Take"];
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [12, c_yellow, 27, c_white];
 
 
-		//Line 4
+		//Line 8
 		i++;
 		myText[i]		= "You decide to leave the crystal hammer for now";
 		mySpeaker[i]	= id;
+		myTextCol[i]	= [24, c_yellow, 39, c_white];
 		
 		//uncommenting this will make the first conversation begin again
 		//choice_variable	= -1;

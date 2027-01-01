@@ -29,6 +29,29 @@ if(global.recentlyInteracted == 0)
 			
 				exit;
 }
+
+	if(global.itemWrongType == itemBrokenGlassShard)
+{
+	create_textevent(
+	["You go to smack the chiseled rock with the glass", 
+	"Oh!",
+	"You stop yourself before you hit the rock",
+	"That would probably just break the glass..."],
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+	-1,
+);
+			
+				global.itemCheck = 0;
+			
+				exit;
+}
 		
 			if(global.itemWrongType == itemHeavyRock)
 {

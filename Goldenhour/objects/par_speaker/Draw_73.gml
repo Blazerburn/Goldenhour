@@ -1,6 +1,6 @@
 /// @description Insert description here
 // You can write your code in this editor
-var dr = detection_radius
+/*var dr = detection_radius
 var xdr = xdetection_radius
 var ydr = ydetection_radius
 draw_set_colour(c_white);

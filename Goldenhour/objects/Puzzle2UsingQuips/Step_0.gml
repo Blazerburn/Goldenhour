@@ -87,7 +87,7 @@ if(global.recentlyInteracted == 0)
 					//script_execute_alt(change_variable( obj_BrokenPathPickup, "choice_variable", "Used"));
 				
 							create_textevent(
-	["You pull out the piece of broken glass you got from the mosaic", 
+	["You pull out the piece of broken glass you got from the church", 
 	"You hold it against the rope and begin to slice through it",
 	"It takes a minute, but you slice through it all",
 	"The ropes come undone with a snap"],
